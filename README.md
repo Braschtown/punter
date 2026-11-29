@@ -139,6 +139,20 @@ Fixed rules, defined in [`scripts/lib/forward.mjs`](scripts/lib/forward.mjs), th
 - **Verdicts:** judged exactly like the market tests (300 races, out of sample, against the favourite and random baselines). The [dashboard](https://braschtown.github.io/punter/#/forward) (Tests > Forward tests) lets you filter and break any test down by track, condition, distance, class, jockey and more, but filtered views never get a verdict.
 - **Changing a test:** never edit a test's rule once it has data. Add a new test with a new id and date instead.
 
+### Winner analysis
+
+[`scripts/winners.mjs`](scripts/winners.mjs) looks back over every settled Australian thoroughbred race in a date range and asks, for each trait (price, market rank, price move, barrier, runs since a spell, last start, speed map, weight, claim, age, sex, class, distance, track condition, track, jockey, trainer and more), whether runners with that trait won more or less often than their closing prices said they should.
+
+```bash
+node scripts/winners.mjs 2026-11-08 2026-11-28
+```
+
+- **A/E:** actual wins divided by the wins the closing prices predicted, with the margin taken out. Above 1 means the market underrated the group. Traits shared by the whole race (track, distance, condition) always have an A/E of 1, so only their return is shown.
+- **Return:** $1 on every runner in the group at Ladbrokes' final price, with a 95% interval resampled by race.
+- **Two periods:** the first two thirds of the dates and the last third. A group only "holds up" if it has 100 or more runners and is positive in both. With hundreds of groups, some look good by luck.
+- **Output** (data branch, `winners/`): `FROM_TO-report.json`, `FROM_TO-winners.csv` (one row per winner) and `FROM_TO-runners.csv` (one row per runner, for your own analysis).
+- **Form before 11 Nov:** [`scripts/backfill-form.mjs`](scripts/backfill-form.mjs) fetched it after the race, into `backfill/`. The report counts those races separately.
+
 ### Baselines
 
 Every strategy is measured against two baselines:
