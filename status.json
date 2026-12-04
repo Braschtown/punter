@@ -2,73 +2,73 @@
   "jobs": {
     "snapshot": {
       "lastRun": {
-        "utc": "2026-12-04T11:20:01Z",
-        "bne": "2026-12-04T21:20:01+10:00"
+        "utc": "2026-12-04T11:25:01Z",
+        "bne": "2026-12-04T21:25:01+10:00"
       },
       "finished": {
-        "utc": "2026-12-04T11:20:03Z",
-        "bne": "2026-12-04T21:20:03+10:00"
+        "utc": "2026-12-04T11:25:05Z",
+        "bne": "2026-12-04T21:25:05+10:00"
       },
       "ok": true,
       "errors": 0,
       "gaps": 0,
       "counts": {
         "lateCaptures": 1,
-        "racesPicked": 1,
-        "picks": 30,
+        "earlyChecks": 1,
         "races": 206
       }
     },
     "results": {
       "lastRun": {
-        "utc": "2026-12-04T11:10:11Z",
-        "bne": "2026-12-04T21:10:11+10:00"
+        "utc": "2026-12-04T11:25:05Z",
+        "bne": "2026-12-04T21:25:05+10:00"
       },
       "finished": {
-        "utc": "2026-12-04T11:10:12Z",
-        "bne": "2026-12-04T21:10:12+10:00"
+        "utc": "2026-12-04T11:25:07Z",
+        "bne": "2026-12-04T21:25:07+10:00"
       },
       "ok": true,
       "errors": 0,
-      "gaps": 0,
+      "gaps": 1,
       "counts": {
-        "pending": 1
+        "settled": 1,
+        "abandoned": 1
       }
     },
     "analysis": {
       "lastRun": {
-        "utc": "2026-12-04T11:10:12Z",
-        "bne": "2026-12-04T21:10:12+10:00"
+        "utc": "2026-12-04T11:25:07Z",
+        "bne": "2026-12-04T21:25:07+10:00"
       },
       "finished": {
-        "utc": "2026-12-04T11:10:13Z",
-        "bne": "2026-12-04T21:10:13+10:00"
+        "utc": "2026-12-04T11:25:07Z",
+        "bne": "2026-12-04T21:25:07+10:00"
       },
       "ok": true,
       "errors": 0,
       "gaps": 0,
       "counts": {
-        "unchanged": 1,
-        "thoroughbredRaces": 1225,
+        "updated": 1,
+        "thoroughbredRaces": 1226,
         "greyhoundRaces": 349
       }
     },
     "forward": {
       "lastRun": {
-        "utc": "2026-12-04T11:10:13Z",
-        "bne": "2026-12-04T21:10:13+10:00"
+        "utc": "2026-12-04T11:25:07Z",
+        "bne": "2026-12-04T21:25:07+10:00"
       },
       "finished": {
-        "utc": "2026-12-04T11:10:14Z",
-        "bne": "2026-12-04T21:10:14+10:00"
+        "utc": "2026-12-04T11:25:08Z",
+        "bne": "2026-12-04T21:25:08+10:00"
       },
       "ok": true,
       "errors": 0,
       "gaps": 0,
       "counts": {
-        "unchanged": 1,
+        "updated": 1,
         "days": 24,
-        "settledBets": 34744
+        "settledBets": 34778
       }
     }
   },
@@ -78,12 +78,12 @@
       "state": "OK",
       "lastError": null,
       "lastRun": {
-        "utc": "2026-12-04T11:20:01Z",
-        "bne": "2026-12-04T21:20:01+10:00"
+        "utc": "2026-12-04T11:25:05Z",
+        "bne": "2026-12-04T21:25:05+10:00"
       },
       "lastOk": {
-        "utc": "2026-12-04T11:20:01Z",
-        "bne": "2026-12-04T21:20:01+10:00"
+        "utc": "2026-12-04T11:25:05Z",
+        "bne": "2026-12-04T21:25:05+10:00"
       }
     },
     "racing-results": {
@@ -92,12 +92,12 @@
       "note": "Results come from the Ladbrokes event feed. Official body pages are linked, not read.",
       "lastError": null,
       "lastRun": {
-        "utc": "2026-12-04T11:10:11Z",
-        "bne": "2026-12-04T21:10:11+10:00"
+        "utc": "2026-12-04T11:25:05Z",
+        "bne": "2026-12-04T21:25:05+10:00"
       },
       "lastOk": {
-        "utc": "2026-12-04T11:10:11Z",
-        "bne": "2026-12-04T21:10:11+10:00"
+        "utc": "2026-12-04T11:25:05Z",
+        "bne": "2026-12-04T21:25:05+10:00"
       }
     },
     "betfair": {
@@ -107,6 +107,15 @@
     }
   },
   "log": [
+    {
+      "utc": "2026-12-04T11:25:07Z",
+      "bne": "2026-12-04T21:25:07+10:00",
+      "job": "results",
+      "level": "gap",
+      "message": "Esperance R7 2026-12-04: no late price for 13 runner(s)",
+      "raceId": "ae3bda66-bd01-4711-9771-2709be0f9c3d",
+      "key": "nolate:ae3bda66-bd01-4711-9771-2709be0f9c3d"
+    },
     {
       "utc": "2026-12-04T10:25:07Z",
       "bne": "2026-12-04T20:25:07+10:00",
