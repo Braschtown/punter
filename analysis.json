@@ -1,7 +1,7 @@
 {
   "generated": {
-    "utc": "2026-12-17T05:30:07Z",
-    "bne": "2026-12-17T15:30:07+10:00"
+    "utc": "2026-12-17T05:45:10Z",
+    "bne": "2026-12-17T15:45:10+10:00"
   },
   "minRaces": 300,
   "settings": {
@@ -16,10 +16,10 @@
   },
   "counts": {
     "thoroughbred": {
-      "races": 1826,
-      "runners": 17386,
-      "runnersWithEarly": 17093,
-      "runnersWithLate": 16747,
+      "races": 1827,
+      "runners": 17396,
+      "runnersWithEarly": 17103,
+      "runnersWithLate": 16757,
       "dates": 40
     },
     "greyhound": {
@@ -50,13 +50,13 @@
     "thoroughbred": {
       "favourite": {
         "all": {
-          "roi": -0.1054,
+          "roi": -0.1048,
           "ci": [
-            -0.1645,
-            -0.0492
+            -0.1644,
+            -0.0462
           ],
-          "races": 1826,
-          "staked": 1826
+          "races": 1827,
+          "staked": 1827
         },
         "inSample": {
           "roi": -0.1266,
@@ -68,24 +68,24 @@
           "staked": 1335
         },
         "outOfSample": {
-          "roi": -0.0475,
+          "roi": -0.0457,
           "ci": [
-            -0.1597,
-            0.0579
+            -0.1557,
+            0.065
           ],
-          "races": 491,
-          "staked": 491
+          "races": 492,
+          "staked": 492
         }
       },
       "random": {
         "all": {
-          "roi": -0.2969,
+          "roi": -0.2972,
           "ci": [
-            -0.3347,
-            -0.2602
+            -0.3359,
+            -0.2592
           ],
-          "races": 1826,
-          "staked": 1826
+          "races": 1827,
+          "staked": 1827
         },
         "inSample": {
           "roi": -0.2859,
@@ -97,13 +97,13 @@
           "staked": 1335
         },
         "outOfSample": {
-          "roi": -0.3268,
+          "roi": -0.3278,
           "ci": [
-            -0.394,
-            -0.2448
+            -0.3967,
+            -0.2506
           ],
-          "races": 491,
-          "staked": 491
+          "races": 492,
+          "staked": 492
         }
       }
     },
@@ -175,25 +175,25 @@
       "description": "Does the early price beat the closing price on average? Backing everything early is compared with backing everything at the close.",
       "byCode": {
         "thoroughbred": {
-          "n": 1792,
-          "runners": 17093,
+          "n": 1793,
+          "runners": 17103,
           "meanDrift": 0.006,
           "driftNote": "Implied probability at the close minus at the early price. Positive means the price shortened after we first saw it.",
           "pctEarlyLonger": 0.4206,
           "pctEarlyShorter": 0.506,
           "earlyVsLate": {
-            "runners": 16739,
+            "runners": 16749,
             "pctEarlyLonger": 0.492
           },
           "roiEarly": {
             "all": {
-              "roi": -0.2335,
+              "roi": -0.2337,
               "ci": [
-                -0.2717,
-                -0.1916
+                -0.2737,
+                -0.1949
               ],
-              "races": 1792,
-              "staked": 17093
+              "races": 1793,
+              "staked": 17103
             },
             "inSample": {
               "roi": -0.2291,
@@ -205,24 +205,24 @@
               "staked": 12396
             },
             "outOfSample": {
-              "roi": -0.2449,
+              "roi": -0.2459,
               "ci": [
-                -0.3153,
-                -0.1704
+                -0.3201,
+                -0.1649
               ],
-              "races": 491,
-              "staked": 4697
+              "races": 492,
+              "staked": 4707
             }
           },
           "roiClose": {
             "all": {
-              "roi": -0.3003,
+              "roi": -0.3006,
               "ci": [
-                -0.3396,
-                -0.257
+                -0.3377,
+                -0.2623
               ],
-              "races": 1792,
-              "staked": 17093
+              "races": 1793,
+              "staked": 17103
             },
             "inSample": {
               "roi": -0.2853,
@@ -234,13 +234,13 @@
               "staked": 12396
             },
             "outOfSample": {
-              "roi": -0.3401,
+              "roi": -0.3411,
               "ci": [
-                -0.4071,
-                -0.263
+                -0.4104,
+                -0.2666
               ],
-              "races": 491,
-              "staked": 4697
+              "races": 492,
+              "staked": 4707
             }
           },
           "verdict": "No edge",
@@ -326,28 +326,28 @@
       "description": "Do runners in each price band win as often as their price implies? Longshots are usually overbet.",
       "byCode": {
         "thoroughbred": {
-          "n": 1826,
+          "n": 1827,
           "bands": [
             {
               "band": "$1-2",
               "lo": 1,
               "hi": 2,
-              "runners": 399,
-              "wins": 213,
-              "impliedPct": 0.6142,
-              "actualPct": 0.5338,
+              "runners": 400,
+              "wins": 214,
+              "impliedPct": 0.614,
+              "actualPct": 0.535,
               "actualCi": [
-                0.4848,
-                0.5822
+                0.486,
+                0.5833
               ],
               "roi": {
-                "roi": -0.1339,
+                "roi": -0.1314,
                 "ci": [
-                  -0.2117,
-                  -0.0549
+                  -0.2143,
+                  -0.0522
                 ],
-                "races": 398,
-                "staked": 399
+                "races": 399,
+                "staked": 400
               }
             },
             {
@@ -398,73 +398,73 @@
               "band": "$5-8",
               "lo": 5,
               "hi": 8,
-              "runners": 2459,
+              "runners": 2462,
               "wins": 325,
               "impliedPct": 0.1623,
-              "actualPct": 0.1322,
+              "actualPct": 0.132,
               "actualCi": [
-                0.1194,
-                0.1461
+                0.1192,
+                0.146
               ],
               "roi": {
-                "roi": -0.1951,
+                "roi": -0.1961,
                 "ci": [
-                  -0.2724,
-                  -0.1182
+                  -0.2713,
+                  -0.126
                 ],
-                "races": 1399,
-                "staked": 2459
+                "races": 1400,
+                "staked": 2462
               }
             },
             {
               "band": "$8-13",
               "lo": 8,
               "hi": 13,
-              "runners": 2890,
+              "runners": 2891,
               "wins": 260,
               "impliedPct": 0.1031,
-              "actualPct": 0.09,
+              "actualPct": 0.0899,
               "actualCi": [
-                0.0801,
+                0.08,
                 0.1009
               ],
               "roi": {
-                "roi": -0.1445,
+                "roi": -0.1448,
                 "ci": [
-                  -0.2335,
-                  -0.0496
+                  -0.2336,
+                  -0.0483
                 ],
-                "races": 1473,
-                "staked": 2890
+                "races": 1474,
+                "staked": 2891
               }
             },
             {
               "band": "$13-21",
               "lo": 13,
               "hi": 21,
-              "runners": 2613,
+              "runners": 2614,
               "wins": 114.5,
               "impliedPct": 0.0637,
               "actualPct": 0.0438,
               "actualCi": [
                 0.0368,
-                0.0526
+                0.0525
               ],
               "roi": {
-                "roi": -0.3081,
+                "roi": -0.3083,
                 "ci": [
-                  -0.4323,
-                  -0.1798
+                  -0.4271,
+                  -0.1863
                 ],
-                "races": 1411,
-                "staked": 2613
+                "races": 1412,
+                "staked": 2614
               }
             },
             {
               "band": "$21-51",
               "lo": 21,
               "hi": 51,
-              "runners": 3037,
+              "runners": 3039,
               "wins": 68,
               "impliedPct": 0.0341,
               "actualPct": 0.0224,
@@ -473,20 +473,20 @@
                 0.0283
               ],
               "roi": {
-                "roi": -0.3579,
+                "roi": -0.3583,
                 "ci": [
-                  -0.5138,
-                  -0.193
+                  -0.5047,
+                  -0.2005
                 ],
-                "races": 1468,
-                "staked": 3037
+                "races": 1469,
+                "staked": 3039
               }
             },
             {
               "band": "$51+",
               "lo": 51,
               "hi": null,
-              "runners": 2858,
+              "runners": 2860,
               "wins": 13,
               "impliedPct": 0.0113,
               "actualPct": 0.0045,
@@ -495,13 +495,13 @@
                 0.0078
               ],
               "roi": {
-                "roi": -0.6725,
+                "roi": -0.6727,
                 "ci": [
-                  -0.8427,
-                  -0.4885
+                  -0.8372,
+                  -0.482
                 ],
-                "races": 1327,
-                "staked": 2858
+                "races": 1328,
+                "staked": 2860
               }
             }
           ],
@@ -741,18 +741,18 @@
       "description": "How much the bookmaker's win market adds up to over 100%. Higher means a bigger margin against the punter.",
       "byCode": {
         "thoroughbred": {
-          "n": 1826,
+          "n": 1827,
           "close": {
             "mean": 0.2111,
             "ci": [
               0.2098,
               0.2123
             ],
-            "races": 1826
+            "races": 1827
           },
           "late": {
             "mean": 0.2514,
-            "races": 1754
+            "races": 1755
           },
           "byTrack": [
             {
@@ -1062,8 +1062,8 @@
             },
             {
               "track": "Seymour",
-              "races": 10,
-              "mean": 0.2265
+              "races": 11,
+              "mean": 0.2266
             },
             {
               "track": "Randwick",
