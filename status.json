@@ -2,67 +2,67 @@
   "jobs": {
     "snapshot": {
       "lastRun": {
-        "utc": "2027-01-01T05:55:01Z",
-        "bne": "2027-01-01T15:55:01+10:00"
+        "utc": "2027-01-01T06:00:00Z",
+        "bne": "2027-01-01T16:00:00+10:00"
       },
       "finished": {
-        "utc": "2027-01-01T05:55:11Z",
-        "bne": "2027-01-01T15:55:11+10:00"
+        "utc": "2027-01-01T06:00:07Z",
+        "bne": "2027-01-01T16:00:07+10:00"
       },
       "ok": true,
       "errors": 0,
       "gaps": 0,
       "counts": {
-        "lateCaptures": 4,
-        "racesPicked": 1,
-        "picks": 31,
-        "earlyChecks": 4,
+        "lateCaptures": 5,
+        "racesPicked": 3,
+        "picks": 71,
         "races": 185
       }
     },
     "results": {
       "lastRun": {
-        "utc": "2027-01-01T05:45:07Z",
-        "bne": "2027-01-01T15:45:07+10:00"
+        "utc": "2027-01-01T06:00:07Z",
+        "bne": "2027-01-01T16:00:07+10:00"
       },
       "finished": {
-        "utc": "2027-01-01T05:45:12Z",
-        "bne": "2027-01-01T15:45:12+10:00"
+        "utc": "2027-01-01T06:00:14Z",
+        "bne": "2027-01-01T16:00:14+10:00"
       },
       "ok": true,
       "errors": 0,
-      "gaps": 0,
+      "gaps": 1,
       "counts": {
-        "pending": 3,
-        "settled": 3
+        "settled": 5,
+        "abandoned": 1,
+        "pending": 1
       }
     },
     "analysis": {
       "lastRun": {
-        "utc": "2027-01-01T05:45:12Z",
-        "bne": "2027-01-01T15:45:12+10:00"
+        "utc": "2027-01-01T06:00:14Z",
+        "bne": "2027-01-01T16:00:14+10:00"
       },
       "finished": {
-        "utc": "2027-01-01T05:45:13Z",
-        "bne": "2027-01-01T15:45:13+10:00"
+        "utc": "2027-01-01T06:00:15Z",
+        "bne": "2027-01-01T16:00:15+10:00"
       },
       "ok": true,
       "errors": 0,
       "gaps": 0,
       "counts": {
         "updated": 1,
-        "thoroughbredRaces": 2517,
-        "greyhoundRaces": 697
+        "thoroughbredRaces": 2521,
+        "greyhoundRaces": 698
       }
     },
     "forward": {
       "lastRun": {
-        "utc": "2027-01-01T05:45:13Z",
-        "bne": "2027-01-01T15:45:13+10:00"
+        "utc": "2027-01-01T06:00:15Z",
+        "bne": "2027-01-01T16:00:15+10:00"
       },
       "finished": {
-        "utc": "2027-01-01T05:45:15Z",
-        "bne": "2027-01-01T15:45:15+10:00"
+        "utc": "2027-01-01T06:00:16Z",
+        "bne": "2027-01-01T16:00:16+10:00"
       },
       "ok": true,
       "errors": 0,
@@ -70,7 +70,7 @@
       "counts": {
         "updated": 1,
         "days": 51,
-        "settledBets": 74514
+        "settledBets": 74626
       }
     }
   },
@@ -80,12 +80,12 @@
       "state": "OK",
       "lastError": null,
       "lastRun": {
-        "utc": "2027-01-01T05:55:01Z",
-        "bne": "2027-01-01T15:55:01+10:00"
+        "utc": "2027-01-01T06:00:07Z",
+        "bne": "2027-01-01T16:00:07+10:00"
       },
       "lastOk": {
-        "utc": "2027-01-01T05:55:01Z",
-        "bne": "2027-01-01T15:55:01+10:00"
+        "utc": "2027-01-01T06:00:07Z",
+        "bne": "2027-01-01T16:00:07+10:00"
       }
     },
     "racing-results": {
@@ -94,12 +94,12 @@
       "note": "Results come from the Ladbrokes event feed. Official body pages are linked, not read.",
       "lastError": null,
       "lastRun": {
-        "utc": "2027-01-01T05:45:07Z",
-        "bne": "2027-01-01T15:45:07+10:00"
+        "utc": "2027-01-01T06:00:07Z",
+        "bne": "2027-01-01T16:00:07+10:00"
       },
       "lastOk": {
-        "utc": "2027-01-01T05:45:07Z",
-        "bne": "2027-01-01T15:45:07+10:00"
+        "utc": "2027-01-01T06:00:07Z",
+        "bne": "2027-01-01T16:00:07+10:00"
       }
     },
     "betfair": {
@@ -109,6 +109,15 @@
     }
   },
   "log": [
+    {
+      "utc": "2027-01-01T06:00:13Z",
+      "bne": "2027-01-01T16:00:13+10:00",
+      "job": "results",
+      "level": "gap",
+      "message": "Gatton R7 2027-01-01: no late price for 15 runner(s)",
+      "raceId": "6460f6a7-8fc5-4f00-bf00-ab669f0d4713",
+      "key": "nolate:6460f6a7-8fc5-4f00-bf00-ab669f0d4713"
+    },
     {
       "utc": "2027-01-01T05:15:12Z",
       "bne": "2027-01-01T15:15:12+10:00",
