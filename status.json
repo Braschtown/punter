@@ -2,65 +2,68 @@
   "jobs": {
     "snapshot": {
       "lastRun": {
-        "utc": "2027-01-01T02:10:00Z",
-        "bne": "2027-01-01T12:10:00+10:00"
+        "utc": "2027-01-01T02:15:00Z",
+        "bne": "2027-01-01T12:15:00+10:00"
       },
       "finished": {
-        "utc": "2027-01-01T02:10:05Z",
-        "bne": "2027-01-01T12:10:05+10:00"
+        "utc": "2027-01-01T02:15:07Z",
+        "bne": "2027-01-01T12:15:07+10:00"
       },
       "ok": true,
       "errors": 0,
       "gaps": 0,
       "counts": {
-        "lateCaptures": 3,
+        "lateCaptures": 2,
         "racesPicked": 1,
-        "picks": 34,
+        "picks": 31,
+        "earlyChecks": 3,
         "races": 185
       }
     },
     "results": {
       "lastRun": {
-        "utc": "2027-01-01T02:00:06Z",
-        "bne": "2027-01-01T12:00:06+10:00"
+        "utc": "2027-01-01T02:15:07Z",
+        "bne": "2027-01-01T12:15:07+10:00"
       },
       "finished": {
-        "utc": "2027-01-01T02:00:06Z",
-        "bne": "2027-01-01T12:00:06+10:00"
+        "utc": "2027-01-01T02:15:11Z",
+        "bne": "2027-01-01T12:15:11+10:00"
       },
       "ok": true,
       "errors": 0,
-      "gaps": 0,
+      "gaps": 1,
       "counts": {
+        "settled": 2,
+        "abandoned": 1,
         "pending": 1
       }
     },
     "analysis": {
       "lastRun": {
-        "utc": "2027-01-01T02:00:06Z",
-        "bne": "2027-01-01T12:00:06+10:00"
+        "utc": "2027-01-01T02:15:11Z",
+        "bne": "2027-01-01T12:15:11+10:00"
       },
       "finished": {
-        "utc": "2027-01-01T02:00:07Z",
-        "bne": "2027-01-01T12:00:07+10:00"
+        "utc": "2027-01-01T02:15:11Z",
+        "bne": "2027-01-01T12:15:11+10:00"
       },
       "ok": true,
       "errors": 0,
       "gaps": 0,
       "counts": {
-        "unchanged": 1,
-        "thoroughbredRaces": 2477,
+        "updated": 1,
+        "thoroughbredRaces": 2479,
         "greyhoundRaces": 693
       }
     },
     "forward": {
       "lastRun": {
-        "utc": "2027-01-01T02:00:07Z",
-        "bne": "2027-01-01T12:00:07+10:00"
+        "utc": "2027-01-01T02:15:11Z",
+        "bne": "2027-01-01T12:15:11+10:00"
       },
       "finished": {
-        "utc": "2027-01-01T02:00:08Z",
-        "bne": "2027-01-01T12:00:08+10:00"
+        "utc": "2027-01-01T02:15:13Z",
+        "bne": "2027-01-01T12:15:13+10:00"
       },
       "ok": true,
       "errors": 0,
@@ -68,7 +71,7 @@
       "counts": {
         "updated": 1,
         "days": 51,
-        "settledBets": 73410
+        "settledBets": 73468
       }
     }
   },
@@ -78,12 +81,12 @@
       "state": "OK",
       "lastError": null,
       "lastRun": {
-        "utc": "2027-01-01T02:10:00Z",
-        "bne": "2027-01-01T12:10:00+10:00"
+        "utc": "2027-01-01T02:15:07Z",
+        "bne": "2027-01-01T12:15:07+10:00"
       },
       "lastOk": {
-        "utc": "2027-01-01T02:10:00Z",
-        "bne": "2027-01-01T12:10:00+10:00"
+        "utc": "2027-01-01T02:15:07Z",
+        "bne": "2027-01-01T12:15:07+10:00"
       }
     },
     "racing-results": {
@@ -92,12 +95,12 @@
       "note": "Results come from the Ladbrokes event feed. Official body pages are linked, not read.",
       "lastError": null,
       "lastRun": {
-        "utc": "2027-01-01T02:00:06Z",
-        "bne": "2027-01-01T12:00:06+10:00"
+        "utc": "2027-01-01T02:15:07Z",
+        "bne": "2027-01-01T12:15:07+10:00"
       },
       "lastOk": {
-        "utc": "2027-01-01T02:00:06Z",
-        "bne": "2027-01-01T12:00:06+10:00"
+        "utc": "2027-01-01T02:15:07Z",
+        "bne": "2027-01-01T12:15:07+10:00"
       }
     },
     "betfair": {
@@ -107,6 +110,15 @@
     }
   },
   "log": [
+    {
+      "utc": "2027-01-01T02:15:10Z",
+      "bne": "2027-01-01T12:15:10+10:00",
+      "job": "results",
+      "level": "gap",
+      "message": "Gatton R1 2027-01-01: no late price for 12 runner(s)",
+      "raceId": "26f0ed0c-1e03-4d99-a810-fb52ae548911",
+      "key": "nolate:26f0ed0c-1e03-4d99-a810-fb52ae548911"
+    },
     {
       "utc": "2026-12-31T13:45:04Z",
       "bne": "2026-12-31T23:45:04+10:00",
